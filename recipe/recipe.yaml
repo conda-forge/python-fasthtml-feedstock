@@ -26,14 +26,14 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.2.7
+    - fastcore >=2.3.21
     - python-dateutil
     - starlette >=1.0.1
     - oauthlib
     - itsdangerous
     - python-multipart
     - beautifulsoup4
-    - uvicorn >=0.30
+    - uvicorn-standard >=0.30
     - httpx2
     - websockets >=14
 tests:
