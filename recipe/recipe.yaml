@@ -1,5 +1,5 @@
 context:
-  version: "0.15.13"
+  version: "0.15.14"
 
 package:
   name: python-fasthtml
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/python-fasthtml/python_fasthtml-${{ version }}.tar.gz
-  sha256: 399fb1add2cf3b0b222197cdc9ae104b364157bc4cd20fd54a045385e4e1f258
+  sha256: ca341bcd1753a98152a9e3203a08c79d47ded7ca11b133da5dc647d415c609f5
 
 
 build:
